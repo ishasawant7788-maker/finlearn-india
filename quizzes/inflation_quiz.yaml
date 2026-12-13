@@ -1,0 +1,72 @@
+quiz_id: quiz-inflation  #Unique identifier for this quiz
+title: Inflation and Purchasing Power   #Name of the quiz
+lesson_id: lesson-inflation  #Connects the quiz to its lesson
+
+questions:
+  - id: q1  #unique identifier for each question
+    concept: inflation  #Identifies the concept being tested
+    question: "What does inflation mean?"
+
+    options:
+      - "A continuous rise in the general price level"
+      - "A continuous fall in prices"
+      - "An increase in everyone's income"
+      - "An increase in the value of money"
+
+    correct_answer: 0 #Python uses 0 based indexing, so indexing starts from 0. Here the 0th option is correct
+
+    explanation: >
+      Inflation refers to a sustained increase in the
+      general price level of goods and services over time.
+
+  - id: q2
+    concept: purchasing-power
+    question: "What happens to purchasing power when prices increase but income stays the same?"
+    options:
+      - "Purchasing power increases"
+      - "Purchasing power decreases"
+      - "Purchasing power remains unchanged"
+      - "Money becomes more valuable"
+    correct_answer: 1
+    explanation: >
+      When prices rise but income remains unchanged,
+      the same amount of money buys fewer goods and services.
+
+  - id: q3
+    concept: inflation
+    question: "Which organisation compiles India's Consumer Price Index (CPI)?"
+    options:
+      - "Reserve Bank of India"
+      - "SEBI"
+      - "National Statistical Office"
+      - "State Bank of India"
+    correct_answer: 2
+    explanation: >
+      The National Statistical Office (NSO), under MoSPI,
+      compiles and publishes India's CPI.
+
+  - id: q4
+    concept: inflation
+    question: "What is cost-push inflation?"
+    options:
+      - "Prices rise because production costs increase"
+      - "Prices fall because demand decreases"
+      - "People save more money"
+      - "The value of money increases"
+    correct_answer: 0
+    explanation: >
+      Cost-push inflation occurs when rising production
+      costs lead businesses to increase prices.
+
+  - id: q5
+    concept: inflation
+    question: "What is the difference between inflation and deflation?"
+    options:
+      - "Both mean prices are increasing"
+      - "Inflation means prices rise, deflation means prices fall"
+      - "Inflation means income rises"
+      - "Deflation means money loses purchasing power"
+    correct_answer: 1
+    explanation: >
+      Inflation is a rise in the general price level,
+      while deflation is a sustained fall in the general price level.      
